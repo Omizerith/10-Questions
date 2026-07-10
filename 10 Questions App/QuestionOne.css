@@ -1,0 +1,47 @@
+body {
+    background-color: background: #4B0082;
+    background: linear-gradient(to bottom, #4B0082 0%, #3C0073 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%, #4B0082), color-stop(100%, #3C0073));
+    background: -webkit-linear-gradient(top, #4B0082 0%, #3C0073 100%);
+    background: -moz-linear-gradient(top, #4B0082 0%, #3C0073 100%);
+    background: -o-linear-gradient(top, #4B0082 0%, #3C0073 100%);
+    background: -ms-linear-gradient(top, #4B0082 0%, #3C0073 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#4B0082', endColorstr='#3C0073', GradientType=0);
+    border: 1px solid #2D0064;
+    box-shadow: inset 0 1px 0 #5A0F91;
+    -webkit-box-shadow: inset 0 1px 0 #5A0F91;
+    -moz-box-shadow: inset 0 1px 0 #5A0F91;
+    align-items: center;
+}
+
+
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+    color: black;
+   
+}
+
+h2 {
+    text-align: center;
+    font-size: 25px;
+    color: black;
+   
+}
+
+
+Button {
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+    padding: 50px 100px; 
+    font-size: 50px;
+    border: none;
+    
+
+}
+
+p1
+{
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
